@@ -1,0 +1,19 @@
+ENCAB
+
+List of things still to do in EnCAB Program:
+--------------------------------------------
+
+? add JSON as input possibility (for files with .json extension)
+
+? favicon.ico
+
+? everything in *_index.html files
+
+? calc() function circular
+? python check js <op>
+
+? ZIP file in archives/ instead of CSV (more accessible)
+
+? Create BibTex entry for each algorithm, link on algorithm, also make one with all algorithms and (perhaps) all bibliography
+
+? USE GitHub Actions CI/CD to make running EnCAB possible from within GitHub directly
