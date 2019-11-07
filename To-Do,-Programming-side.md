@@ -7,6 +7,7 @@
 ### High Priority:
 
 * Within each algorithm, "Source info:" and "Also cited in:" should have hyperlinks to bibliography.
+
 EXAMPLE:
 Source info:	Robson 1999, 67-69 	Also cited in:	Heimpel 2009, 67-69
 "Robson 1999" should be hyperlinked to #RobsonE in the bibliography, and Heimpel 2009 should link to #HeimpelW.
