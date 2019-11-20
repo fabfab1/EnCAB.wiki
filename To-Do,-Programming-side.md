@@ -27,6 +27,9 @@ EXAMPLE: "Created by/on: Buccellati F., 30.02.2018" The Buccellait F. now links 
 
 * ZIP filenames for archives should also have _HHMMSS at end of filename, so ZIP files are not overwritten
 
+* Add date/time for build at bottom of the 4 algorithm pages (Algorithms sorted by: Bibliography, Material, Step in Process, Type of Algorithm)
+{{ dateFormat "02 Jan 06 15:04 MST" .Date.UTC }}
+
 ### Low Priority:
 
 * USE GitHub Actions CI/CD to make running EnCAB possible from within GitHub directly
