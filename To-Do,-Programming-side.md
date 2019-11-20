@@ -18,14 +18,14 @@ Note2 that sometimes there are 3 or more authors
 (so Robson, Heimpel and Buccellati 2050, 99-999 should link to #RobsonE_etal)
 
 * In the algorithms, the "Created by/on:" and "Modified by/on:" link to the incorrect HTML page. They should not link to the bibliography, but to the author pages.
-EXAMPLE: "Created by/on: Buccellati F., 30.02.2018" The Buccellait F. now links to the bibliography page, but should instead open the "BuccellatiF.html" page under authors.
+EXAMPLE: "Created by/on: Buccellati F., 30.02.2018" The Buccellati F. now links to the bibliography page, but should instead open the "BuccellatiF.html" page under authors.
 
-* Also, for "Created by/on:" and "Modified by/on:" they should both accept more than one author, listing them one after the other and giving a hyperlink for each.
+* Also, for "Created by/on:" and "Modified by/on:" they should both accept more than one author, listing them one after the other and giving a hyperlink to each author as above.
 
 
 ### Medium Priority:
 
-* ZIP filenames for archives should also have _HHMMSS at end of filename, so ZIP files are not overwritten
+* ZIP filenames for archival files should also have _HHMMSS (HourMinSec of creation time) at end of filename, so ZIP files are not overwritten
 
 * Add date/time for build at bottom of the 4 algorithm pages (Algorithms sorted by: Bibliography, Material, Step in Process, Type of Algorithm)
 {{ dateFormat "02 Jan 06 15:04 MST" .Date.UTC }}
