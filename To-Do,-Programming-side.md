@@ -32,7 +32,7 @@ EXAMPLE: "Created by/on: Buccellati F., 30.02.2018" The Buccellati F. now links 
 
 ### Low Priority:
 
-* USE GitHub Actions CI/CD to make running EnCAB possible from within GitHub directly
+* USE GitHub Actions CI/CD to make running EnCAB possible from within GitHub directly. Trigger should be a commit to Master branch.
 
 * add JSON as input possibility (for files with .json extension)
 
