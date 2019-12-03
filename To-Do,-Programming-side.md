@@ -25,14 +25,14 @@ EXAMPLE: "Created by/on: Buccellati F., 30.02.2018" The Buccellati F. now links 
 
 ### Medium Priority:
 
-* ZIP filenames for archival files should also have _HHMMSS (HourMinSec of creation time) at end of filename, so ZIP files are not overwritten
+* ~ZIP filenames for archival files should also have _HHMMSS (HourMinSec of creation time) at end of filename, so ZIP files are not overwritten~
 
-* Add date/time for build at bottom of the 4 algorithm pages (Algorithms sorted by: Bibliography, Material, Step in Process, Type of Algorithm)
-{{ dateFormat "02 Jan 06 15:04 MST" .Date.UTC }}
+* ~Add date/time for build at bottom of the 4 algorithm pages (Algorithms sorted by: Bibliography, Material, Step in Process, Type of Algorithm)
+{{ dateFormat "02 Jan 06 15:04 MST" .Date.UTC }}~
 
 ### Low Priority:
 
-* USE GitHub Actions CI/CD to make running EnCAB possible from within GitHub directly. Trigger should be a commit to Master branch.
+* USE GitHub Actions CI/CD to make running EnCAB possible from within GitHub website. Trigger should be a commit to Master branch.
 
 * add JSON as input possibility (for files with .json extension)
 
@@ -40,10 +40,8 @@ EXAMPLE: "Created by/on: Buccellati F., 30.02.2018" The Buccellati F. now links 
 
 * Add counter for author contributions / and another counter for modifications
 
-* favicon.ico
-
-* everything in *_index.html files
+* ~favicon.ico~
 
 * make calc() function circular (so one can also put values into right side box)
 
-* python check js <op>
+* IDEA: everything in *_index.html files
