@@ -45,3 +45,5 @@ EXAMPLE: "Created by/on: Buccellati F., 30.02.2018" The Buccellati F. now links 
 * make calc() function circular (so one can also put values into right side box)
 
 * IDEA: everything in *_index.html files
+
+* Comment code extensively so easily followed by a new programmer or can be used in teaching
