@@ -38,7 +38,7 @@ EXAMPLE: "Created by/on: Buccellati F., 30.02.2018" The Buccellati F. now links 
 
 * Create BibTex entry for each algorithm, link on algorithm, also make one with all algorithms and (perhaps) all bibliography
 
-* Add counter for author contributions / and another counter for modifications
+* Add counter for author contributions / and another counter for modifications. Generate a list for each author with all contributions followed by all modifications.
 
 * ~favicon.ico~
 
