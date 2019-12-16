@@ -6,6 +6,7 @@
 
 ### High Priority:
 
+~
 * Within each algorithm, "Source info:" and "Also cited in:" should have hyperlinks to bibliography.
 
 EXAMPLE:
@@ -21,7 +22,7 @@ Note2 that sometimes there are 3 or more authors
 EXAMPLE: "Created by/on: Buccellati F., 30.02.2018" The Buccellati F. now links to the bibliography page, but should instead open the "BuccellatiF.html" page under authors.
 
 * Also, for "Created by/on:" and "Modified by/on:" they should both accept more than one author, listing them one after the other and giving a hyperlink to each author as above.
-
+~
 
 ### Medium Priority:
 
@@ -41,9 +42,5 @@ EXAMPLE: "Created by/on: Buccellati F., 30.02.2018" The Buccellati F. now links 
 * Add counter for author contributions / and another counter for modifications. Generate a list for each author with all contributions followed by all modifications.
 
 * ~favicon.ico~
-
-* make calc() function circular (so one can also put values into right side box)
-
-* IDEA: everything in *_index.html files
 
 * Comment code extensively so easily followed by a new programmer or can be used in teaching
