@@ -9,10 +9,11 @@
 
 ### Medium Priority:
 
+* USE GitHub Actions CI/CD to make running EnCAB possible from within GitHub website. There should be two triggers: 1) a commit to Master branch should run the program and put result in the Master branch 2) a commit to develop branch should run the program and put result in the develop branch
+
+* Bibliography reference should link to the first letter of the first author's last name.
 
 ### Low Priority:
-
-* USE GitHub Actions CI/CD to make running EnCAB possible from within GitHub website. Trigger should be a commit to Master branch.
 
 * add JSON as input possibility (for files with .json extension)
 _Il formato JSON è necessario? Secondo me renderebbe solo più complicato l'input. In generale è meglio usare un solo formato, al massimo si potrebbe convertire tutti i file XML in JSON._
