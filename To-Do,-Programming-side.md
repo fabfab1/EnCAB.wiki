@@ -11,7 +11,7 @@
 
 * USE GitHub Actions CI/CD to make running EnCAB possible from within GitHub website. The trigger should be a commit to a "pre-print" branch should run the program and put result in the "pre-print" branch
 
-* Bibliography reference should link to the first letter of the first author's last name, no longer the 'last name+first letter of first name' format. So Buccellati, Federico should link to "B" and not "BuccellatiF".
+* Bibliography reference should link to the first letter of the first author's last name, no longer the 'last name+first letter of first name' format. So Buccellati, Federico should link to "B" and not "BuccellatiF". Change also in individual algorithms in "Source info:" and "Also cited in:"
 
 ### Low Priority:
 
