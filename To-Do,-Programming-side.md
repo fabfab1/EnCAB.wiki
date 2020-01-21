@@ -11,7 +11,7 @@
 
 * USE GitHub Actions CI/CD to make running EnCAB possible from within GitHub website. There should be two triggers: 1) a commit to Master branch should run the program and put result in the Master branch 2) a commit to develop branch should run the program and put result in the develop branch
 
-* Bibliography reference should link to the first letter of the first author's last name.
+* Bibliography reference should link to the first letter of the first author's last name, no longer the "BuccellatiF" format.
 
 ### Low Priority:
 
