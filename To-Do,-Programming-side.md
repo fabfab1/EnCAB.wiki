@@ -6,12 +6,13 @@
 
 ### High Priority:
 
-
-### Medium Priority:
+* Allow for 2 initals in first name of authors (e.g. Harper C.R., should resolve to HarperCR) Once done, change algorithms back to Harper C.R. (I have changed them to just C. for now)
 
 * USE GitHub Actions CI/CD to make running EnCAB possible from within GitHub website. The trigger should be a commit to a "pre-print" branch should run the program and put result in the "pre-print" branch
 
-* Bibliography reference should link to the first letter of the first author's last name, no longer the 'last name+first letter of first name' format. So Buccellati, Federico should link to "B" and not "BuccellatiF". Change also in individual algorithms in "Source info:" and "Also cited in:"
+### Medium Priority:
+
+
 
 ### Low Priority:
 
