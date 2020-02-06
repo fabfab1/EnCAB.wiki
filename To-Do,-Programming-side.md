@@ -8,6 +8,8 @@
 
 * Allow for 2 initals in first name of authors (e.g. Harper C.R., should resolve to HarperCR) Once done, change algorithms back to Harper C.R. (I have changed them to just C. for now)
 
+* the "et al." as part of the author name in the Bibliography is not capitalized: so bibliography anchor is to "Doat_etal" and not "Doat_Etal"
+
 * USE GitHub Actions CI/CD to make running EnCAB possible from within GitHub website. The trigger should be a commit to a "pre-print" branch should run the program and put result in the "pre-print" branch
 
 ### Medium Priority:
