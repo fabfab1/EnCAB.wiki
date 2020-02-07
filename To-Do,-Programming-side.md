@@ -28,6 +28,7 @@ _Bibtex: quale formato? Solitamente viene usato per le bibliografie, non saprei 
 * Add counter for author contributions / and another counter for modifications. Generate a list for each author with all contributions followed by all modifications.
 _Il numero di contributi e modifiche dove andrebbe inserito? E la lista completa?_
 
+* Is there a better way to input the bibliography? Either a copy-paste from Zotero (HTML export) or perhaps a link to the Zotero Group directly?
 
 ### Completed:
 
