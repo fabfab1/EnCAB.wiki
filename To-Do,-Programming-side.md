@@ -8,10 +8,10 @@
 
 * Allow for 2 initals in first name of authors (e.g. Harper C.R., should resolve to HarperCR) Once done, change algorithms back to Harper C.R. (I have changed them to just C. for now)
 
-* All index pages should not list pages with _data. E.g. units_index.html should list bricks but not brick_data in <section>. Also, each unit should be on a separate line, so:
-brick
-celsius
-cm
+* All index pages should not list pages with _data. E.g. units_index.html should list bricks but not brick_data in <section>. Also, each unit should be on a separate line, so:  
+brick  
+celsius  
+cm  
 ...
 
 * the "et al." as part of the author name in the Bibliography is not capitalized: so bibliography anchor is to "DoatP_etal" and not "DoatP_Etal"; and BrunkeH_etal as well. This should also be reflected in the "Source Info:" field of the algorithms, so "DoatP_etal" and not "DoatP_Etal"
