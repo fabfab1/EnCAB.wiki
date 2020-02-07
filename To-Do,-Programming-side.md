@@ -30,6 +30,8 @@ cm
 
 * change order of log file so that all bibliographical problems are together first, then missing HTML pages, then problems with calculation (and give a title to each section in log file, e.g. ----- Bibliographical Problems -----)
 
+* improve the 'How to cite:' with the author(s) and year
+
 * add JSON as input possibility (for files with .json extension)
 _Il formato JSON è necessario? Secondo me renderebbe solo più complicato l'input. In generale è meglio usare un solo formato, al massimo si potrebbe convertire tutti i file XML in JSON._
 
