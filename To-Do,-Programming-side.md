@@ -6,7 +6,9 @@
 
 ### High Priority:
 
-* Allow for 2 initals in first name of authors (e.g. Harper C.R., should resolve to HarperCR) Once done, change algorithms back to Harper C.R. (I have changed them to just C. for now)
+* Allow for 2 initals in first name of authors (e.g. Harper C.R., should resolve to HarperCR) Once done, change algorithms back to Harper C.R. (I have changed them to just C. for now). Should also allow for a dash in first name, so J-C (as in Bessac)
+
+* "Also cited in" points only to last name, not lastname+first initial (e.g. in Brysbaert_2015_94_1.xml link is to bibliography/bibliography.html#DeHaan but should be DeHaanHJ)
 
 * Adjust favicon.ico to be like one in \EnCAB\docs\illustrations\favicon\EnCAB ICO.png
 
