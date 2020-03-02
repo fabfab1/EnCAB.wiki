@@ -32,19 +32,18 @@ cm
 
 ### Low Priority:
 
-* change order of log file so that all bibliographical problems are together first, then missing HTML pages, then problems with calculation (and give a title to each section in log file, e.g. ----- Bibliographical Problems -----)
+* ~change order of log file so that all bibliographical problems are together first, then missing HTML pages, then problems with calculation (and give a title to each section in log file, e.g. ----- Bibliographical Problems -----)~
 
 * ~improve the 'How to cite:' with the author(s) and year~
 
-* add JSON as input possibility (for files with .json extension)
-_Il formato JSON è necessario? Secondo me renderebbe solo più complicato l'input. In generale è meglio usare un solo formato, al massimo si potrebbe convertire tutti i file XML in JSON._
+* add JSON as input possibility (for files with .json extension)  
+_Is JSON format needed? It is best to have only one format, if needed we can convert the XML in JSON._
 
-* Create BibTex entry for each algorithm, link on algorithm, also make one with all algorithms and (perhaps) all bibliography
-_Bibtex: quale formato? Solitamente viene usato per le bibliografie, non saprei che formato usare per gli algoritmi.
-    In ogni caso penso si crea un unico file contenenti tutti i bibtex (come qui: https://www.lri.fr/~filliatr/bibtex2html/doc/examples/biblio-these_bib.html#Abrial96 ) e si aggiunge [bib] dopo il nome della bibliografia / algoritmo rimandante alla voce nel file._
+* Create BibTex entry for each algorithm, link on algorithm (using [bib]), also make one with all algorithms and (perhaps) all bibliography  
+_Which type for Bibtex entries? See here for a list: https://en.wikipedia.org/wiki/BibTeX#Entry_types Example Bibtex: https://www.lri.fr/~filliatr/bibtex2html/doc/examples/biblio-these_bib.html#Abrial96 _
 
 * Add counter for author contributions / and another counter for modifications. Generate a list for each author with all contributions followed by all modifications.
-_Il numero di contributi e modifiche dove andrebbe inserito? E la lista completa?_
+_Where to put the counters on the page? And where to put the lists?_
 
 * Is there a better way to input the bibliography? Either a copy-paste from Zotero (HTML export) or perhaps a link to the Zotero Group directly?
 
