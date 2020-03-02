@@ -40,9 +40,9 @@ cm
 _Is JSON format needed? It is best to have only one format, if needed we can convert the XML in JSON._
 
 * Create BibTex entry for each algorithm, link on algorithm (using [bib]), also make one with all algorithms and (perhaps) all bibliography  
-_Which type for Bibtex entries? See here for a list: https://en.wikipedia.org/wiki/BibTeX#Entry_types Example Bibtex: https://www.lri.fr/~filliatr/bibtex2html/doc/examples/biblio-these_bib.html#Abrial96 _
+_Which type for Bibtex entries? See here for a list: https://en.wikipedia.org/wiki/BibTeX#Entry_types Example Bibtex: https://www.lri.fr/~filliatr/bibtex2html/doc/examples/biblio-these_bib.html#Abrial96_
 
-* Add counter for author contributions / and another counter for modifications. Generate a list for each author with all contributions followed by all modifications.
+* Add counter for author contributions / and another counter for modifications. Generate a list for each author with all contributions followed by all modifications.  
 _Where to put the counters on the page? And where to put the lists?_
 
 * Is there a better way to input the bibliography? Either a copy-paste from Zotero (HTML export) or perhaps a link to the Zotero Group directly?
