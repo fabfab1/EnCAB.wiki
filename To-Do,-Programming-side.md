@@ -6,11 +6,11 @@
 
 ### High Priority:
 
-* Allow for 2 initals in first name of authors (e.g. Harper C.R., should resolve to HarperCR) Once done, change algorithms back to Harper C.R. (I have changed them to just C. for now). Should also allow for a dash in first name, so J-C (as in Bessac). This should work for both primary and 'also cited in' authors (see next point as well).
+* ~Allow for 2 initals in first name of authors (e.g. Harper C.R., should resolve to HarperCR) Once done, change algorithms back to Harper C.R. (I have changed them to just C. for now). Should also allow for a dash in first name, so J-C (as in Bessac). This should work for both primary and 'also cited in' authors (see next point as well).~
 
-* "Also cited in" points only to last name, not lastname+first initial(s) - (e.g. in Brysbaert_2015_94_1.xml link is to bibliography/bibliography.html#DeHaan but should be DeHaanHJ)
+* ~"Also cited in" points only to last name, not lastname+first initial(s) - (e.g. in Brysbaert_2015_94_1.xml link is to bibliography/bibliography.html#DeHaan but should be DeHaanHJ)~ It was missing from the algorithms data.
 
-* Adjust favicon.ico to be like one in \EnCAB\docs\illustrations\favicon\EnCAB ICO.png
+* ~Adjust favicon.ico to be like one in \EnCAB\docs\illustrations\favicon\EnCAB ICO.png~
 
 * All index pages should not list pages with _data. E.g. units_index.html should list bricks but not brick_data in 'section'. Also, each unit should be on a separate line, so:  
 brick  
