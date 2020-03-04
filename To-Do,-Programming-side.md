@@ -6,7 +6,6 @@
 
 ### High Priority:
 
-* ~"Also cited in" points only to last name, not lastname+first initial(s) - (e.g. in Brysbaert_2015_94_1.xml link is to bibliography/bibliography.html#DeHaan but should be DeHaanHJ)~ It was missing from the algorithms data.
 
 ### Medium Priority:
 
@@ -14,7 +13,7 @@
 
 ### Low Priority:
 
-* in the 'How to cite:' portion of each algorithm, all authors after the first should have their first initial come before the last name. So: "How to cite (guidelines):	Buccellati F., Marko J. 2019, alg. Brysbaert_2015_94_1" should be "How to cite (guidelines):	Buccellati F., J. Marko 2019, alg. Brysbaert_2015_94_1" with the "J." of Marko's first name before his last name.
+* in the 'How to cite:' portion of each algorithm, all authors after the first should have their first initial come before the last name. So: "How to cite (guidelines):	Buccellati F., Marko J. 2019, alg. Brysbaert_2015_94_1" should be "How to cite (guidelines):	Buccellati F., J. Marko 2019, alg. Brysbaert_2015_94_1" with the "J." of Marko's first name before his last name. (no need to change this in the Created by/on or the Modified by/on entries)
 
 * add JSON as input possibility (for files with .json extension)  
 _Is JSON format needed? It is best to have only one format, if needed we can convert the XML in JSON._
@@ -70,3 +69,5 @@ cm
 * ~change order of log file so that all bibliographical problems are together first, then missing HTML pages, then problems with calculation (and give a title to each section in log file, e.g. ----- Bibliographical Problems -----)~
 
 * ~improve the 'How to cite:' with the author(s) and year~
+
+* ~"Also cited in" points only to last name, not lastname+first initial(s) - (e.g. in Brysbaert_2015_94_1.xml link is to bibliography/bibliography.html#DeHaan but should be DeHaanHJ)~ ~It was missing from the algorithms data.~
