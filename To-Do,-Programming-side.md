@@ -13,7 +13,11 @@
 
 * change directory names: 1) "algorithms" to "algorithm_indices" and 2) "algorithms_data" to "algorithms_xml"
 
-* in the 'How to cite:' portion of each algorithm, all authors after the first should have their first initial come before the last name. So: "How to cite (guidelines):	Buccellati F., Marko J. 2019, alg. Brysbaert_2015_94_1" should be "How to cite (guidelines):	Buccellati F., J. Marko 2019, alg. Brysbaert_2015_94_1" with the "J." of Marko's first name before his last name. (no need to change this in the Created by/on or the Modified by/on entries)
+* in the 'How to cite:' portion of each algorithm, all authors after the first should have their first initial come before the last name and the word 'and' added between the two. So:
+"How to cite (guidelines):	Buccellati F., Marko J. 2019, alg. Brysbaert_2015_94_1"
+should be
+"How to cite (guidelines):	Buccellati F. and J. Marko 2019, alg. Brysbaert_2015_94_1"
+with the "J." of Marko's first name before his last name, and the word 'and' between the authors (if there are more than 2 authors, then Author1, Author2 and Author3. (no need to change this in the Created by/on or the Modified by/on entries)
 
 ### Low Priority:
 
