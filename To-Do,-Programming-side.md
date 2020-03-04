@@ -11,7 +11,7 @@
 
 * USE GitHub Actions CI/CD to make running EnCAB possible from within GitHub website. The trigger should be a commit to a "pre-print" branch should run the program and put result in the "pre-print" branch
 
-*change directory names: 1) "algorithms" to "algorithm_indices" and 2) "algorithms_data" to "algorithms_xml"
+* change directory names: 1) "algorithms" to "algorithm_indices" and 2) "algorithms_data" to "algorithms_xml"
 
 * in the 'How to cite:' portion of each algorithm, all authors after the first should have their first initial come before the last name. So: "How to cite (guidelines):	Buccellati F., Marko J. 2019, alg. Brysbaert_2015_94_1" should be "How to cite (guidelines):	Buccellati F., J. Marko 2019, alg. Brysbaert_2015_94_1" with the "J." of Marko's first name before his last name. (no need to change this in the Created by/on or the Modified by/on entries)
 
